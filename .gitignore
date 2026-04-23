@@ -1,0 +1,32 @@
+# Ambiente virtual Python
+.venv/
+
+# Claude Code
+.claude/
+
+# Documento interno
+PRD.md
+
+# Logs dbt (raiz)
+logs/
+
+# Artefatos dbt
+ecommerce/target/
+ecommerce/dbt_packages/
+ecommerce/logs/
+
+# Credenciais e configs locais
+*.env
+.env*
+profiles.yml
+secrets.yml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Sistema
+.DS_Store
+Thumbs.db
