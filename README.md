@@ -11,7 +11,40 @@
 
 [![Arquitetura Medalhão — E-commerce Analytics](assets/architecture.png)](https://excalidraw.com/#json=XPkzy_KBaTNQHNU1ek3dY,aGL-p65872auxgFQqX-zbw)
 
-Projeto de engenharia de dados que implementa uma **camada analítica completa** sobre um banco PostgreSQL de e-commerce, utilizando **dbt** e a **Arquitetura Medalhão** (Bronze → Silver → Gold).
+Este projeto implementa uma camada analítica completa para um e-commerce, estruturando dados brutos em informações prontas para análise e tomada de decisão.
+
+A solução utiliza **dbt + PostgreSQL** e segue a **Arquitetura Medalhão** (Bronze → Silver → Gold) para organizar, transformar e disponibilizar os dados de forma escalável, auditável e orientada a negócio.
+
+O pipeline transforma dados transacionais (vendas, clientes, produtos e preços de concorrentes) em KPIs e data marts voltados para áreas estratégicas como Sales, Customer Success e Pricing.
+
+## 🎯 Objetivo
+
+O objetivo principal é converter dados operacionais em insights acionáveis, garantindo:
+
+- Confiabilidade dos dados através de camadas bem definidas (contrato, limpeza e consumo)
+- Padronização das transformações usando dbt
+- Facilidade de análise com modelos prontos para consumo
+- Escalabilidade para evolução do pipeline
+- Flexibilidade de negócio com regras parametrizáveis (ex: segmentação de clientes)
+
+Na prática, o projeto responde perguntas como:
+
+- Como está a evolução de receita ao longo do tempo?
+- Quais clientes geram mais valor (segmentação)?
+- Nosso preço está competitivo em relação ao mercado?
+- Qual o crescimento mês a mês (MoM)?
+
+## O que esse projeto entrega
+- Pipeline analítico estruturado em camadas (Bronze, Silver, Gold)
+- Modelos organizados por domínio de negócio
+- Data marts prontos para dashboards e análises
+- Métricas consolidadas como:
+
+Receita
+- Ticket médio
+- Crescimento mensal
+- Segmentação de clientes
+- Competitividade de preços
 
 ---
 
